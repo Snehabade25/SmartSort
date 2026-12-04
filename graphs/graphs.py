@@ -12,9 +12,28 @@ threshold_file = RESULTS / "threshold_results.csv"
 if not main_file.exists():
     raise SystemExit("Missing results/benchmark_results.csv. Run the C++ benchmark first.")
 
+# Load and validate benchmark data
 df = pd.read_csv(main_file)
+
+required_columns = [
+    "Algorithm", "Dataset", "Size", "Time_ms",
+    "Comparisons", "Moves", "Correct"
+]
+
+missing = [col for col in required_columns if col not in df.columns]
+
+if missing:
+    raise ValueError(f"Missing required columns: {', '.join(missing)}")
+
 df["Time_ms"] = pd.to_numeric(df["Time_ms"], errors="coerce")
 df["Comparisons"] = pd.to_numeric(df["Comparisons"], errors="coerce")
+df["Moves"] = pd.to_numeric(df["Moves"], errors="coerce")
+df["Size"] = pd.to_numeric(df["Size"], errors="coerce")
+
+df = df.dropna(subset=["Algorithm", "Dataset", "Size", "Time_ms", "Comparisons"])
+
+if df.empty:
+    raise ValueError("No valid benchmark records available for graph generation.")
 
 # 1: runtime vs input size for random input
 random_df = df[df["Dataset"] == "Random"]
@@ -22,9 +41,11 @@ plt.figure()
 for name, group in random_df.groupby("Algorithm"):
     group = group.sort_values("Size")
     plt.plot(group["Size"], group["Time_ms"], marker="o", label=name)
-plt.title("Sorting Algorithm Runtime on Random Data")
-plt.xlabel("Number of elements")
-plt.ylabel("Average runtime (ms)")
+plt.title("Sorting Algorithm Runtime on Random Data", fontsize=14, fontweight="bold")
+plt.xlabel("Number of elements", fontsize=11)
+plt.ylabel("Average runtime (ms)", fontsize=11)
+plt.xticks(fontsize=9)
+plt.yticks(fontsize=9)
 plt.legend()
 plt.grid(True, alpha=0.3)
 plt.tight_layout()

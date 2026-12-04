@@ -133,5 +133,11 @@ def main():
     try: print(compile_engine())
     except Exception as e: print(e)
     print('SmartSort dashboard: http://127.0.0.1:8765')
-    ThreadingHTTPServer(('127.0.0.1',8765),Handler).serve_forever()
+    server = ThreadingHTTPServer(('127.0.0.1', 8765), Handler)
+try:
+    server.serve_forever()
+except KeyboardInterrupt:
+    print("\nSmartSort server stopped.")
+finally:
+    server.server_close()
 if __name__=='__main__': main()

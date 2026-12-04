@@ -1,0 +1,6 @@
+SmartSort.exe
+*.o
+__pycache__/
+results/*.csv
+graphs/output/*.png
+graphs/output/*.csv

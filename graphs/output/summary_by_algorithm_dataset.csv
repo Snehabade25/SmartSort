@@ -1,0 +1,26 @@
+Algorithm,Dataset,mean_time_ms,mean_comparisons,mean_moves,all_runs_correct
+Heap Sort,Duplicates,10.02752,921657.0,0.0,True
+Heap Sort,NearlySorted,10.163720000000001,988013.0,0.0,True
+Heap Sort,Random,7.072839999999999,957892.4,0.0,True
+Heap Sort,Reverse,10.19992,927688.6,0.0,True
+Heap Sort,Sorted,9.787479999999999,988501.2,0.0,True
+Hybrid Merge,Duplicates,7.313720000000001,576509.8,589906.4,True
+Hybrid Merge,NearlySorted,4.50948,377070.4,416345.8,True
+Hybrid Merge,Random,8.859399999999999,593662.2,600190.2,True
+Hybrid Merge,Reverse,6.17772,570267.8,789430.4,True
+Hybrid Merge,Sorted,3.1277999999999997,220766.4,408811.2,True
+Hybrid Quick,Duplicates,4.5104,439571.0,31383.6,True
+Hybrid Quick,NearlySorted,2.0544000000000002,426012.2,33686.4,True
+Hybrid Quick,Random,5.2642,651083.0,196178.8,True
+Hybrid Quick,Reverse,2.98704,736122.0,55314.6,True
+Hybrid Quick,Sorted,1.6322400000000001,415624.8,32265.8,True
+Merge Sort,Duplicates,24.47228,480362.8,531758.4,True
+Merge Sort,NearlySorted,23.5512,424637.6,531758.4,True
+Merge Sort,Random,13.33248,487746.6,531758.4,True
+Merge Sort,Reverse,26.177119999999995,260441.4,531758.4,True
+Merge Sort,Sorted,14.0976,272382.4,531758.4,True
+Quick Sort,Duplicates,5.08132,529512.6,0.0,True
+Quick Sort,NearlySorted,3.12784,515869.4,0.0,True
+Quick Sort,Random,4.66648,591726.2,0.0,True
+Quick Sort,Reverse,3.8024,824222.8,0.0,True
+Quick Sort,Sorted,2.06752,507001.4,0.0,True

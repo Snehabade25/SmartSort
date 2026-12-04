@@ -1,0 +1,38 @@
+SMARTSORT - DAA PROJECT SUMMARY
+
+Project: Performance Analysis using Pareto (Multiple Algorithms)
+
+Algorithms:
+1. Merge Sort
+2. Quick Sort
+3. Heap Sort
+4. Hybrid Merge Sort
+5. Hybrid Quick Sort
+
+Datasets:
+1. Random
+2. Sorted
+3. Reverse
+4. NearlySorted
+5. Duplicates
+
+Input sizes:
+1000, 5000, 10000, 50000, 100000
+
+Default insertion threshold: 32
+Benchmark repetitions: 3
+
+Generated results:
+- results/benchmark_results.csv
+- results/threshold_results.csv
+- graphs/output/pareto_front.csv
+- graphs/output/summary_by_algorithm_dataset.csv
+
+Generated graphs:
+- pareto_front.png
+- runtime_by_dataset.png
+- runtime_random.png
+- threshold_hybrid_merge.png
+- threshold_hybrid_quick.png
+
+Correctness: The displayed benchmark results report successful sorting.

@@ -1,0 +1,20 @@
+SourceCSV,Dataset,Size,Algorithm,Time_ms,Comparisons,Threshold,Pareto,NormalizedBalancedScore,Recommended
+results/custom_benchmark_results.csv,Random,100000,Merge Sort,64.855667,1536050,0,true,0.500000,false
+results/custom_benchmark_results.csv,Random,100000,Quick Sort,20.075667,1899060,0,false,,false
+results/custom_benchmark_results.csv,Random,100000,Heap Sort,25.288000,3019649,0,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Merge,23.657667,1557644,8,true,0.113064,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Quick,12.362667,1855762,8,true,0.081114,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Merge,16.428667,1639281,16,true,0.064920,true
+results/custom_benchmark_results.csv,Random,100000,Hybrid Quick,14.985667,1903059,16,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Merge,20.695667,1762945,24,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Quick,14.311333,1982353,24,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Merge,35.468333,1859608,32,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Quick,24.476333,2075683,32,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Merge,30.322333,1945010,48,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Quick,25.364667,2289046,48,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Merge,37.811667,2380973,64,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Quick,24.222333,2507771,64,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Merge,31.994333,2380973,96,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Quick,26.149000,3025789,96,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Merge,36.011667,3506814,128,false,,false
+results/custom_benchmark_results.csv,Random,100000,Hybrid Quick,30.982333,3494480,128,false,,false

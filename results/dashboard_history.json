@@ -1,0 +1,986 @@
+[
+  {
+    "id": "20261203190131332989",
+    "date": "2026-12-03T19:01:31",
+    "label": "100,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 100000,
+        "algorithm": "Hybrid Merge",
+        "time": 16.428667,
+        "comparisons": 1639281,
+        "threshold": 16,
+        "pareto": true,
+        "score": 0.06492,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203190109189296",
+    "date": "2026-12-03T19:01:09",
+    "label": "100,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 100000,
+        "algorithm": "Hybrid Quick",
+        "time": 11.640667,
+        "comparisons": 1855762,
+        "threshold": 8,
+        "pareto": true,
+        "score": 0.081114,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203184857771054",
+    "date": "2026-12-03T18:48:57",
+    "label": "Full benchmark + threshold experiment",
+    "mode": "Full",
+    "source": "benchmark_results.csv",
+    "groups": 25,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 1000,
+        "algorithm": "Quick Sort",
+        "time": 0.1986,
+        "comparisons": 11420,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.26493,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 5000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.5992,
+        "comparisons": 66902,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.151935,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Quick Sort",
+        "time": 1.1996,
+        "comparisons": 144130,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.102764,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 50000,
+        "algorithm": "Quick Sort",
+        "time": 6.6168,
+        "comparisons": 861574,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.119348,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 100000,
+        "algorithm": "Quick Sort",
+        "time": 14.5158,
+        "comparisons": 1875952,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.114548,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 1000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 3476,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 5000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.0,
+        "comparisons": 45223,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.116845,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.4948,
+        "comparisons": 54640,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.06312,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 50000,
+        "algorithm": "Hybrid Merge",
+        "time": 3.399,
+        "comparisons": 323632,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.038652,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 100000,
+        "algorithm": "Hybrid Merge",
+        "time": 11.3444,
+        "comparisons": 697264,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.069351,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 1000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.0,
+        "comparisons": 9751,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.189286,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 5000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.4002,
+        "comparisons": 76913,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.320606,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 1.2838,
+        "comparisons": 137578,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.267238,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 50000,
+        "algorithm": "Hybrid Merge",
+        "time": 8.9972,
+        "comparisons": 859951,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.319273,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 100000,
+        "algorithm": "Hybrid Merge",
+        "time": 19.608,
+        "comparisons": 1769902,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.292826,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 1000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 4994,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 5000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.1996,
+        "comparisons": 45598,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.042933,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.6014,
+        "comparisons": 101155,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.044548,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 50000,
+        "algorithm": "Hybrid Quick",
+        "time": 2.9718,
+        "comparisons": 621627,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.038988,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 100000,
+        "algorithm": "Hybrid Quick",
+        "time": 6.4992,
+        "comparisons": 1355267,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.039971,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203184824742565",
+    "date": "2026-12-03T18:48:24",
+    "label": "Full benchmark + threshold experiment",
+    "mode": "Full",
+    "source": "benchmark_results.csv",
+    "groups": 25,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 1000,
+        "algorithm": "Quick Sort",
+        "time": 0.0,
+        "comparisons": 11420,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.165908,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 5000,
+        "algorithm": "Quick Sort",
+        "time": 0.9022,
+        "comparisons": 65555,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.156713,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 1.6006,
+        "comparisons": 143455,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.145204,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 50000,
+        "algorithm": "Quick Sort",
+        "time": 7.5968,
+        "comparisons": 861574,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.168313,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 100000,
+        "algorithm": "Quick Sort",
+        "time": 12.5748,
+        "comparisons": 1875952,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.142858,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 1000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 3476,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 5000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 24820,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.4018,
+        "comparisons": 54640,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.055818,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 50000,
+        "algorithm": "Hybrid Merge",
+        "time": 1.399,
+        "comparisons": 323632,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.024335,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 100000,
+        "algorithm": "Hybrid Merge",
+        "time": 8.126,
+        "comparisons": 697264,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.135872,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 1000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.0,
+        "comparisons": 9751,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.189286,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 5000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.4006,
+        "comparisons": 66286,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.289849,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.6,
+        "comparisons": 137578,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.271253,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 50000,
+        "algorithm": "Hybrid Merge",
+        "time": 5.0,
+        "comparisons": 859951,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.341982,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 100000,
+        "algorithm": "Hybrid Merge",
+        "time": 18.5818,
+        "comparisons": 1769902,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.348394,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 1000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 4994,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 5000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.1984,
+        "comparisons": 45598,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.042933,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.4002,
+        "comparisons": 101155,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.044548,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 50000,
+        "algorithm": "Hybrid Quick",
+        "time": 2.748,
+        "comparisons": 621627,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.038988,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 100000,
+        "algorithm": "Hybrid Quick",
+        "time": 6.3754,
+        "comparisons": 1355267,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.039971,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203184001248980",
+    "date": "2026-12-03T18:40:01",
+    "label": "10,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.955333,
+        "comparisons": 143516,
+        "threshold": 16,
+        "pareto": true,
+        "score": 0.060767,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203012907378643",
+    "date": "2026-12-03T01:29:07",
+    "label": "10,000 elements - Duplicates",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Duplicates",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.331,
+        "comparisons": 109354,
+        "threshold": 24,
+        "pareto": true,
+        "score": 0.027107,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203012835481873",
+    "date": "2026-12-03T01:28:35",
+    "label": "10,000 elements - NearlySorted",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "NearlySorted",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.0,
+        "comparisons": 93199,
+        "threshold": 64,
+        "pareto": true,
+        "score": 0.035043,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203012726123543",
+    "date": "2026-12-03T01:27:26",
+    "label": "10,000 elements - Reverse",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Reverse",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.0,
+        "comparisons": 138655,
+        "threshold": 96,
+        "pareto": true,
+        "score": 0.103676,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203012633954771",
+    "date": "2026-12-03T01:26:33",
+    "label": "10,000 elements - Sorted",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Sorted",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.664,
+        "comparisons": 44896,
+        "threshold": 96,
+        "pareto": true,
+        "score": 0.071173,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261203005814641242",
+    "date": "2026-12-03T00:58:14",
+    "label": "10,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.666667,
+        "comparisons": 160660,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.105921,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261202212300782775",
+    "date": "2026-12-02T21:23:00",
+    "label": "10,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Quick Sort",
+        "time": 0.498667,
+        "comparisons": 142848,
+        "threshold": 0,
+        "pareto": true,
+        "score": 0.095433,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261202212222541996",
+    "date": "2026-12-02T21:22:22",
+    "label": "10,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 1.998667,
+        "comparisons": 143516,
+        "threshold": 16,
+        "pareto": true,
+        "score": 0.080648,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261129234008829279",
+    "date": "2026-11-29T23:40:08",
+    "label": "benchmark_results.csv",
+    "mode": "CSV analysis",
+    "source": "benchmark_results.csv",
+    "groups": 25,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 1000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 13338,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.283938,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 5000,
+        "algorithm": "Quick Sort",
+        "time": 0.664667,
+        "comparisons": 65555,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.171948,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 1.328667,
+        "comparisons": 143455,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.149455,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 50000,
+        "algorithm": "Quick Sort",
+        "time": 5.662667,
+        "comparisons": 861574,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.117297,
+        "recommended": true
+      },
+      {
+        "dataset": "Random",
+        "size": 100000,
+        "algorithm": "Hybrid Quick",
+        "time": 10.188667,
+        "comparisons": 2054577,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.174737,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 1000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 3476,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 5000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 24820,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.333333,
+        "comparisons": 54640,
+        "threshold": 32,
+        "pareto": true,
+        "score": 9.8e-05,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 50000,
+        "algorithm": "Hybrid Merge",
+        "time": 2.333,
+        "comparisons": 323632,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.076888,
+        "recommended": true
+      },
+      {
+        "dataset": "Sorted",
+        "size": 100000,
+        "algorithm": "Hybrid Merge",
+        "time": 3.337,
+        "comparisons": 697264,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.047928,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 1000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.0,
+        "comparisons": 9751,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.189286,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 5000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.0,
+        "comparisons": 76913,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.320606,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.334,
+        "comparisons": 137578,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.224769,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 50000,
+        "algorithm": "Hybrid Quick",
+        "time": 1.701333,
+        "comparisons": 1073815,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.35123,
+        "recommended": true
+      },
+      {
+        "dataset": "Reverse",
+        "size": 100000,
+        "algorithm": "Hybrid Merge",
+        "time": 7.232333,
+        "comparisons": 1769902,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.34757,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 1000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 4994,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 5000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.0,
+        "comparisons": 39355,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.0,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 10000,
+        "algorithm": "Hybrid Merge",
+        "time": 0.333,
+        "comparisons": 87156,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.071337,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 50000,
+        "algorithm": "Hybrid Quick",
+        "time": 1.004667,
+        "comparisons": 621627,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.038988,
+        "recommended": true
+      },
+      {
+        "dataset": "NearlySorted",
+        "size": 100000,
+        "algorithm": "Hybrid Quick",
+        "time": 2.662333,
+        "comparisons": 1355267,
+        "threshold": 32,
+        "pareto": true,
+        "score": 0.039971,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261129233541477984",
+    "date": "2026-11-29T23:35:41",
+    "label": "100,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 100000,
+        "algorithm": "Hybrid Merge",
+        "time": 17.131667,
+        "comparisons": 1557644,
+        "threshold": 8,
+        "pareto": true,
+        "score": 0.090378,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261129233433986542",
+    "date": "2026-11-29T23:34:33",
+    "label": "10,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 1.336333,
+        "comparisons": 143516,
+        "threshold": 16,
+        "pareto": true,
+        "score": 0.061167,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261129233423585750",
+    "date": "2026-11-29T23:34:23",
+    "label": "10,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 1.006333,
+        "comparisons": 138773,
+        "threshold": 8,
+        "pareto": true,
+        "score": 0.081621,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "20261129233313085466",
+    "date": "2026-11-29T23:33:13",
+    "label": "10,000 elements - Random",
+    "mode": "Custom",
+    "source": "custom_benchmark_results.csv",
+    "groups": 1,
+    "winners": [
+      {
+        "dataset": "Random",
+        "size": 10000,
+        "algorithm": "Hybrid Quick",
+        "time": 0.665333,
+        "comparisons": 143516,
+        "threshold": 16,
+        "pareto": true,
+        "score": 0.060767,
+        "recommended": true
+      }
+    ]
+  }
+]
